@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+/* =========================================
+   ESTATEFLOW - REAL ESTATE DESIGN SYSTEM
+========================================= */
+
+:root {
+  /* Brand Colors */
+  --primary: #244d3a;
+  --secondary: #526258;
+  --forest-green: #244d3a;
+
+  /* Primary Containers */
+  --primary-container: #e3ede7;
+  --inverse-primary: #a4d0b7;
+
+  /* Secondary Containers */
+  --secondary-container: #e7e5e0;
+
+  /* Surface Colors */
+  --surface: #f7f5f0;
+  --surface-container: #ebe8e1;
+
+  /* Background */
+  --background: #f7f5f0;
+
+  /* Text Colors */
+  --text-primary: #171717;
+  --text-secondary: #526258;
+  --text-muted: #737373;
+  --text-white: #ffffff;
+
+  /* Outline / Border */
+  --outline: #737373;
+  --outline-variant: #e7e5e0;
+  --border: #e7e5e0;
+
+  /* Error Colors */
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+
+  /* Inverse Colors */
+  --inverse-surface: #171717;
+
+  /* Neutral Colors */
+  --deep-charcoal: #171717;
+  --muted-gray: #737373;
+
+  /* =========================================
+     TYPOGRAPHY
+  ========================================= */
+
+  --font-display: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  /* Font Weights */
+  --font-weight-display: 600;
+  --font-weight-body: 400;
+  --font-weight-label: 500;
+
+  /* =========================================
+     BORDER RADIUS
+  ========================================= */
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* =========================================
+     SHADOWS
+  ========================================= */
+
+  --shadow-sm: 0 2px 8px rgba(23, 23, 23, 0.04);
+  --shadow-md: 0 8px 24px rgba(23, 23, 23, 0.08);
+  --shadow-lg: 0 16px 48px rgba(23, 23, 23, 0.12);
+}
+
+/* =========================================
+   TAILWIND CSS V4 THEME
+========================================= */
+
+@theme inline {
+  /* Brand */
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-forest-green: var(--forest-green);
+
+  /* Containers */
+  --color-primary-container: var(--primary-container);
+  --color-secondary-container: var(--secondary-container);
+
+  /* Surface */
+  --color-surface: var(--surface);
+  --color-surface-container: var(--surface-container);
+
+  /* Background */
+  --color-background: var(--background);
+
+  /* Text */
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-white: var(--text-white);
+
+  /* Outline */
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-border: var(--border);
+
+  /* Error */
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+
+  /* Inverse */
+  --color-inverse-primary: var(--inverse-primary);
+  --color-inverse-surface: var(--inverse-surface);
+
+  /* Neutral */
+  --color-deep-charcoal: var(--deep-charcoal);
+  --color-muted-gray: var(--muted-gray);
+
+  /* Typography */
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-label: var(--font-label);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--text-white);
+}
